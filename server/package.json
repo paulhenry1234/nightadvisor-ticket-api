@@ -1,0 +1,28 @@
+{
+  "name": "nightadvisor-ticket-api",
+  "version": "1.0.0",
+  "description": "Stripe + Firestore backend for NightAdvisor tickets and QR validation.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "nightadvisor",
+    "stripe",
+    "tickets",
+    "firebase"
+  ],
+  "author": "NightAdvisor",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.6.0",
+    "stripe": "^16.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

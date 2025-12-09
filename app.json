@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "NightAdvisor",
+    "slug": "nightadvisor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "nightadvisor",
+
+    "splash": {
+      "image": "./assets/splash-nightadvisor.png",
+      "backgroundColor": "#FF00FF",
+      "resizeMode": "contain"
+    },
+
+    "plugins": [
+      "expo-router",
+      "expo-splash-screen",
+      [
+        "expo-ads-admob",
+        {
+          "userTrackingUsageDescription": "NightAdvisor uses your activity to deliver more relevant club recommendations and ads."
+        }
+      ]
+    ],
+
+    "extra": {
+      "GOOGLE_PLACES_KEY": ""
+    }
+  }
+}
